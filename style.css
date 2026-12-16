@@ -148,6 +148,7 @@ footer nav{display:flex;gap:18px}
 .doc h2{margin:44px 0 12px;font-size:21px;letter-spacing:-.02em}
 .doc table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0}
 .doc th,.doc td{text-align:left;vertical-align:top;padding:12px 12px 12px 0;border-top:1px solid var(--line)}
+.doc td{overflow-wrap:anywhere}
 .doc th{color:var(--ink-2);font-weight:600}
 .todo{background:#FFE08A;border-radius:4px;padding:0 4px}
 
